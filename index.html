@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La New 每日工作流程</title>
+<style>
+body {
+  font-family: sans-serif;
+  background: #f5f1e9;
+  color: #49372b;
+  text-align: center;
+  padding: 30px 16px;
+}
+h1 { font-size: 36px; }
+h2 { font-size: 24px; }
+section {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  margin: 24px auto;
+  max-width: 480px;
+  text-align: left;
+}
+label {
+  display: block;
+  padding: 16px 0;
+  border-bottom: 1px solid #eee;
+}
+input {
+  width: 20px;
+  height: 20px;
+}
+</style>
+</head>
+<body>
+<h1>La New</h1>
+<h2>南港 Citylink</h2>
+<h2>每日工作流程</h2>
+<p id="today"></p>
+<section>
+<h3>每日開店作業</h3>
+<label><input type="checkbox"> 開啟 POS 系統</label>
+<label><input type="checkbox"> 開啟音樂</label>
+<label><input type="checkbox"> 開啟 3D 足測設備</label>
+<label><input type="checkbox"> 開啟招牌燈</label>
+<label><input type="checkbox"> 門市環境清潔</label>
+</section>
+<script>
+document.getElementById('today').textContent =
+new Date().toLocaleDateString('zh-TW', {
+  year: 'numeric',
+  month: 'long',
+  day: 'numeric',
+  weekday: 'long'
+});
+</script>
+</body>
+</html>
